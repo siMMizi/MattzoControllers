@@ -11,6 +11,46 @@
 				{
 					"channel": "A",
 					"attachedDevice": "motor"
+				},
+				{
+					"channel": "B",
+					"attachedDevice": "light"
+				}
+			]
+		}
+	],
+	"events": [
+		{
+			"triggers": [
+				{
+					"source": "rr",
+					"eventType": "fnchanged",
+					"identifier": "f1",
+					"value": "on"
+				}
+			],
+			"actions": [
+				{
+					"address": "00:00:00:00:00:00",
+					"channel": "B",
+					"pwrPerc": 100
+				}
+			]
+		},
+		{
+			"triggers": [
+				{
+					"source": "rr",
+					"eventType": "fnchanged",
+					"identifier": "f1",
+					"value": "off"
+				}
+			],
+			"actions": [
+				{
+					"address": "00:00:00:00:00:00",
+					"channel": "B",
+					"pwrPerc": 0
 				}
 			]
 		}
