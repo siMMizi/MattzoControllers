@@ -6,16 +6,11 @@
 	"bleHubs": [
 		{
 			"type": "CircuitCube",
-			"address": "fc:58:fa:00:00:01",
+			"address": "00:00:00:00:00:00",
 			"channels": [
 				{
 					"channel": "A",
 					"attachedDevice": "motor"
-				},
-				{
-					"channel": "B",
-					"attachedDevice": "motor",
-					"direction": "backward"
 				}
 			]
 		}
