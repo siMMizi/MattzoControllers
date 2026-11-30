@@ -54,6 +54,8 @@ Supported hub types
  - `BuWizz2` BuWizz (version 2.0 only)
  - `CircuitCube` Circuit Cubes Bluetooth Battery Cube (channels `A`, `B` and `C` only, see [loco_CIRCUITCUBE.json](data_example/loco_examples/loco_CIRCUITCUBE.json))
 
+The Circuit Cube advertises itself as `Tenka` followed by the last four hex digits of its MAC address (e.g. `Tenka414A` for `98:da:10:08:41:4a`). Use a BLE scanner app like nRF Connect to find the name, then look for the matching address in the controller log (`BLE : Discovered unknown device`). The cube only accepts one connection at a time, so disconnect any phone app before starting the controller.
+
 The BuWizz 2.0 hub has an additional configuration item `powerlevel` which can hold de following values (case sensitive!):
   - `disabled` Power is disabled
   -  `slow`
